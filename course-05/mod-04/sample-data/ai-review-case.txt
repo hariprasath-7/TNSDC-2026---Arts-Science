@@ -1,0 +1,4 @@
+Proposal:
+A college wants an AI tool to automatically reject internship applications
+using students' home addresses and old grades, with no human review
+and without telling applicants AI was used.
