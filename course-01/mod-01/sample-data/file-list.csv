@@ -1,0 +1,11 @@
+No,Filename,Folder,Department,Size (KB),Date,Type,Backed Up?,Duplicate?
+1,resume.txt,Desktop,Placements,12,2026-09-01,txt,No,Yes
+2,resume FINAL (2).txt,Downloads,Placements,12,2026-09-03,txt,No,Yes
+3,budget new.csv,Downloads,Finance,18,2026-09-05,csv,No,Yes
+4,budget copy.csv,Desktop,Finance,18,2026-09-05,csv,No,Yes
+5,notes unit 1.txt,Downloads,Academics,45,2026-09-08,txt,No,No
+6,receipt sep10.txt,Downloads,Finance,28,2026-09-10,txt,No,No
+7,poster final.txt,Desktop,Events,64,2026-09-12,txt,Yes,No
+8,2026-09-20_Meeting-Notes_v1.txt,Shared/Admin,Admin,22,2026-09-20,txt,Yes,No
+9,2026-09-22_Syllabus_v1.pdf,Shared/Academics,Academics,140,2026-09-22,pdf,Yes,No
+10,2026-09-25_Event-Plan_v2.xlsx,Shared/Events,Events,55,2026-09-25,xlsx,Yes,No
