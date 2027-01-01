@@ -43,3 +43,4 @@ tnsdc-2026-study-material/
 - **Questions separated from answers** — `practice/` files never spoil answers; check `solutions/` only after attempting each question.
 - **Official links kept verbatim** — missing links are explicitly marked `TBD` (no guessed URLs).
 - **Errata & corrections tracked transparently** in each track's `README.md`.
+- **Architecture & decision log:** see [`DESIGN.md`](./DESIGN.md).
