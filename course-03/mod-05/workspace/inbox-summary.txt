@@ -1,0 +1,4 @@
+Email 1: Vendor asks to confirm printing order by tomorrow morning.
+Email 2: Newsletter about next month's tech talk.
+Email 3: Principal asks for final workshop agenda today.
+Email 4: Alumni sharing congratulation message.
