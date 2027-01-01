@@ -1,0 +1,5 @@
+Booking ID,Department,Hall,Date,Status
+B1,Arts,Main Hall,2026-10-15,Approved
+B2,Science,Room 204,2026-10-16,Pending
+B3,Commerce,Main Hall,2026-10-18,Approved
+B4,Arts,Main Hall,2026-10-20,Pending
