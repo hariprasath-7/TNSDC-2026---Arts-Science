@@ -1,46 +1,25 @@
-# TNSDC 2026 Study Material
+# TNSDC 2026 — Arts & Science
 
-Structured, beginner-friendly, self-study and lab-ready course material for **TNSDC 2026**, inspired by the curated practice architecture of `gokul-1998/python-questions` and upgraded for clean navigation, searchable Markdown, and strict separation of practice questions from solutions.
+Simple, visual, practical Jupyter notebooks (`.ipynb`) with real sample files and ready-to-edit `workspace/` folders — built for **VS Code / Antigravity** with zero coding or extra installation required.
 
-## Tracks
+Every module folder (`mod-XX/`) and course `mini-project/` follows the same pattern:
+- `01-concepts.ipynb` — short plain-English concepts, clean PNG diagrams, and verbatim official link.
+- `02-practice.ipynb` — hands-on tasks inside `workspace/` + `#` comment-line answer cells + 5 clear MCQs.
+- `03-solutions.ipynb` — clear worked answers and 1-sentence MCQ explanations.
+- `sample-data/` (untouched backup copy) and `workspace/` (editable practice copy).
 
-| Track | Status | Courses | Modules | Total Hours | Prerequisites |
-|---|---|---:|---:|---:|---|
-| [Arts & Science](./arts-and-science/README.md) | Phase 1 Complete (Courses 1–2 full; Courses 3–6 scaffolded) | 6 | 40 | 50 | Zero coding prerequisite |
-| Engineering | Planned (future phase) | — | — | — | — |
+## Courses
 
-## How This Repository Is Organized
+| # | Course | Modules | Mini-Project | Official Links |
+|---|---|---:|---|---|
+| 1 | [Digital Literacy for Workplace](./course-01/README.md) | 7 | Included | `TBD` |
+| 2 | [AI Fluency](./course-02/README.md) | 6 | Included | 1 course-level MS Learn path |
+| 3 | [AI Powered Work](./course-03/README.md) | 8 | Included | 8 verbatim module links |
+| 4 | [LowCode Automation in Work](./course-04/README.md) | 10 | Included | 10 verbatim module links |
+| 5 | [Security in the AI Era](./course-05/README.md) | 7 | Included | 7 verbatim module links |
+| 6 | [Microsoft Applied Skills](./course-06/README.md) | 2 | Included | 2 verbatim module links |
+| **Total** | **6 Courses** | **40** | **6** | **27 module + 1 course path** |
 
-Every track lives in its own top-level folder so multiple curricula can share consistent conventions:
+## Source Catalog
 
-```text
-tnsdc-2026-study-material/
-├── README.md
-├── .gitignore
-└── arts-and-science/
-    ├── README.md                              # Full 6-course / 40-module matrix & pacing guide
-    ├── sources/
-    │   └── tnsdc-2026-arts-and-science-catalog.csv
-    └── courses/
-        └── course-0X-<slug>/
-            ├── README.md                      # Course metadata, modules & verbatim official links
-            ├── summary.md                     # Visual cheat sheet (Mermaid diagrams & tables)
-            ├── modules/
-            │   └── mod-0Y-<slug>/
-            │       └── mod-0Y.md              # Plain-English concepts, examples & takeaways
-            ├── practice/
-            │   ├── mod-0Y-practice.md         # 5 MCQs + 1 scenario/prompt task + 1 lab checklist
-            │   └── course-assessment.md       # Course-level mini-project & rubric
-            └── solutions/
-                ├── mod-0Y-solutions.md        # Explanations, model prompts & lab answer notes
-                └── course-assessment-solutions.md
-```
-
-## Study Design Rules
-
-- **Strict zero-padded kebab-case** for all folders and filenames so sorting always matches curriculum order.
-- **Pure Markdown everywhere** — works in GitHub, VS Code, Obsidian, or any browser with zero Python/Jupyter setup required.
-- **Questions separated from answers** — `practice/` files never spoil answers; check `solutions/` only after attempting each question.
-- **Official links kept verbatim** — missing links are explicitly marked `TBD` (no guessed URLs).
-- **Errata & corrections tracked transparently** in each track's `README.md`.
-- **Architecture & decision log:** see [`DESIGN.md`](./DESIGN.md).
+Verbatim source metadata and official links: [`sources/tnsdc-2026-arts-and-science-catalog.csv`](./sources/tnsdc-2026-arts-and-science-catalog.csv)
