@@ -1,0 +1,3 @@
+Scenario:
+You want AI to help create a short welcome notice for 100 new students.
+Your folder has: student phone numbers, exam IDs, event date (Nov 5, Main Hall), and rough bullet notes.
