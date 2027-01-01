@@ -13,3 +13,8 @@ desktop.ini
 ~$*.docx
 ~$*.pptx
 *.tmp
+
+# Notebook generated outputs & caches
+.ipynb_checkpoints/
+__pycache__/
+work-output/
