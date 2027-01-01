@@ -1,0 +1,18 @@
+# Course 5 — Security in the AI Era
+
+Simple, visual, practical notebooks — everything happens right inside VS Code / Antigravity using each module's `workspace/` folder.
+
+No coding or extra installation is needed.
+
+## Modules
+
+| # | Module | Notebooks | Practice Files | Official Link |
+|---|---|---|---|---|
+| 1 | Describe the concepts of cybersecurity - Training | Microsoft Learn | [`01-concepts.ipynb`](./mod-01/01-concepts.ipynb) · [`02-practice.ipynb`](./mod-01/02-practice.ipynb) · [`03-solutions.ipynb`](./mod-01/03-solutions.ipynb) | [`sample-data/`](./mod-01/sample-data/) · [`workspace/`](./mod-01/workspace/) | [Link](https://learn.microsoft.com/en-us/training/paths/describe-basic-concepts-of-cybersecurity/) |
+| 2 | Introduction to security, compliance, and identity concepts - Training | Microsoft Learn | [`01-concepts.ipynb`](./mod-02/01-concepts.ipynb) · [`02-practice.ipynb`](./mod-02/02-practice.ipynb) · [`03-solutions.ipynb`](./mod-02/03-solutions.ipynb) | [`sample-data/`](./mod-02/sample-data/) · [`workspace/`](./mod-02/workspace/) | [Link](https://learn.microsoft.com/en-us/training/paths/describe-concepts-of-security-compliance-identity/) |
+| 3 | Introduction to Microsoft security solutions | [`01-concepts.ipynb`](./mod-03/01-concepts.ipynb) · [`02-practice.ipynb`](./mod-03/02-practice.ipynb) · [`03-solutions.ipynb`](./mod-03/03-solutions.ipynb) | [`sample-data/`](./mod-03/sample-data/) · [`workspace/`](./mod-03/workspace/) | [Link](https://learn.microsoft.com/en-us/plans/3op7a6tm28dkdz?learnerGroupId=98f0867f-9b78-484a-b379-3d07b797a181&wt.mc_id=gfeet_IND_Impactsummit_wwl_GK) |
+| 4 | Guided project – Embrace responsible AI | [`01-concepts.ipynb`](./mod-04/01-concepts.ipynb) · [`02-practice.ipynb`](./mod-04/02-practice.ipynb) · [`03-solutions.ipynb`](./mod-04/03-solutions.ipynb) | [`sample-data/`](./mod-04/sample-data/) · [`workspace/`](./mod-04/workspace/) | [Link](https://aiskillsnavigator.microsoft.com/explore/search/module-726126bc8838c34fa0d7c96e0c25288f3c95aa4b2575dcd4de2450dcd36f8d27) |
+| 5 | Describe the data security solutions of Microsoft Purview | [`01-concepts.ipynb`](./mod-05/01-concepts.ipynb) · [`02-practice.ipynb`](./mod-05/02-practice.ipynb) · [`03-solutions.ipynb`](./mod-05/03-solutions.ipynb) | [`sample-data/`](./mod-05/sample-data/) · [`workspace/`](./mod-05/workspace/) | [Link](https://aiskillsnavigator.microsoft.com/explore/search/module-4bb66e66d0f4375661bd36317970466da6d55c1a0dd8ff89359af6bd46495860) |
+| 6 | Describe the data compliance solutions of Microsoft Purview | [`01-concepts.ipynb`](./mod-06/01-concepts.ipynb) · [`02-practice.ipynb`](./mod-06/02-practice.ipynb) · [`03-solutions.ipynb`](./mod-06/03-solutions.ipynb) | [`sample-data/`](./mod-06/sample-data/) · [`workspace/`](./mod-06/workspace/) | [Link](https://aiskillsnavigator.microsoft.com/explore/search/module-d076237a1566aea58c059eec0e1cfbd21cd2d18f59690bdf9a91b1226735ceca) |
+| 7 | Perform basic administrative tasks for Microsoft 365 Copilot | [`01-concepts.ipynb`](./mod-07/01-concepts.ipynb) · [`02-practice.ipynb`](./mod-07/02-practice.ipynb) · [`03-solutions.ipynb`](./mod-07/03-solutions.ipynb) | [`sample-data/`](./mod-07/sample-data/) · [`workspace/`](./mod-07/workspace/) | [Link](https://aiskillsnavigator.microsoft.com/explore/search/module-fb6b9b65d5c82917b3b75e24ce05ca0a4c672292cb3d645fa500d5cf0463614f) |
+| - | Mini-Project: Safe Office & AI Security Audit | [`01-concepts.ipynb`](./mini-project/01-concepts.ipynb) · [`02-practice.ipynb`](./mini-project/02-practice.ipynb) · [`03-solutions.ipynb`](./mini-project/03-solutions.ipynb) | [`sample-data/`](./mini-project/sample-data/) · [`workspace/`](./mini-project/workspace/) | - |
