@@ -1,0 +1,5 @@
+Scenario,Flow Type (Automated / Instant / Scheduled)
+Every Monday send pending task list,
+"When new invoice email arrives, save attachment",
+Click a button to alert team hall is ready,
+"When student submits feedback, add row to Excel",
