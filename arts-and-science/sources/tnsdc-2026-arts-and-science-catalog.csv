@@ -1,0 +1,41 @@
+course_num,course_title,duration_hours,course_url,module_num,module_title,module_url,link_status
+1,"Digital Literacy for Workplace",8,"",1,"Digital Literacy Essentials","",TBD
+1,"Digital Literacy for Workplace",8,"",2,"Essential Information for Digital Age","",TBD
+1,"Digital Literacy for Workplace",8,"",3,"Digital Collaboration in Modern Workplace","",TBD
+1,"Digital Literacy for Workplace",8,"",4,"Digital Content Creation & Responsible Communication","",TBD
+1,"Digital Literacy for Workplace",8,"",5,"No Code Automation Essential for everyday Work","",TBD
+1,"Digital Literacy for Workplace",8,"",6,"Digital Wellbeing and Security Essentials in Modern Workplace","",TBD
+1,"Digital Literacy for Workplace",8,"",7,"Digital Skills for Problem Solving in Workplace","",TBD
+2,"AI Fluency",6,"https://learn.microsoft.com/en-us/training/paths/ai-fluency/",1,"Explore AI Basics","",course_path_only
+2,"AI Fluency",6,"https://learn.microsoft.com/en-us/training/paths/ai-fluency/",2,"Explore Generative AI","",course_path_only
+2,"AI Fluency",6,"https://learn.microsoft.com/en-us/training/paths/ai-fluency/",3,"Internet and Beyond with AI","",course_path_only
+2,"AI Fluency",6,"https://learn.microsoft.com/en-us/training/paths/ai-fluency/",4,"Responsible AI Overview","",course_path_only
+2,"AI Fluency",6,"https://learn.microsoft.com/en-us/training/paths/ai-fluency/",5,"Productivity with AI Applications","",course_path_only
+2,"AI Fluency",6,"https://learn.microsoft.com/en-us/training/paths/ai-fluency/",6,"AI for All","",course_path_only
+3,"AI Powered Work",10,"",1,"Learn AI Prompting Basics","https://aiskillsnavigator.microsoft.com/explore/search/skillingsession-c8a63c1973a01918d0c20b8f81a868a4fc31cceef7c5a843bcb2efe893de2d27",verbatim
+3,"AI Powered Work",10,"",2,"Write effective prompts to achieve optimal results","https://aiskillsnavigator.microsoft.com/explore/search/module-9cfab2f6a2a95c2f4a59c96f248545c56a3499a4264e14a071e4399d8954167e",verbatim
+3,"AI Powered Work",10,"",3,"Prompting for more than code","https://aiskillsnavigator.microsoft.com/player?catalogId=video-1163279abeceb75c05ec34fc30c19494dbe664b3cbe22ed3d9bd8b55035938df",verbatim
+3,"AI Powered Work",10,"",4,"Get Started with Microsoft Copilot","https://learn.microsoft.com/en-us/plans/k72rs2tq8o2w17?learnerGroupId=5bc70771-fa00-4bb0-9c1d-b71e639e0bc3&wt.mc_id=gfeet_IND_Impactsummit_wwl_GK",verbatim
+3,"AI Powered Work",10,"",5,"Work Smarter Using Copilot","https://learn.microsoft.com/en-us/plans/gxqrt3txxrqqe7?learnerGroupId=6a70099d-150e-4d53-8cd4-7a95c5852ebc&wt.mc_id=gfeet_IND_Impactsummit_wwl_GK",verbatim
+3,"AI Powered Work",10,"",6,"Copilot for all the ways you work","https://aiskillsnavigator.microsoft.com/player?catalogId=module-bf50ecadb118e0e91039d83b07cd2f90286da89feb29e3e5b07ea6e43d730692",verbatim
+3,"AI Powered Work",10,"",7,"Build Smarter, Faster: Custom AI Agents with Copilot Studio","https://aiskillsnavigator.microsoft.com/explore/search/video-25375abe65f9d7e55977de121896c184f99d62de8b36c503a9faf94537f32628",verbatim
+3,"AI Powered Work",10,"",8,"Transform your work with Agents","https://learn.microsoft.com/en-us/plans/d8qzu1tw5n88nr?learnerGroupId=bd4d84b8-5fb0-4fa1-b703-b2f1553f6a4e&wt.mc_id=gfeet_IND_Impactsummit_wwl_GK",verbatim
+4,"LowCode Automation in Work",12,"",1,"Business value of Microsoft Power Platform","https://aiskillsnavigator.microsoft.com/explore/search/module-b83a9892137fbedbe2fb9950750f27b6db24b96d9226201a9e78440ff3d7ecdf",verbatim
+4,"LowCode Automation in Work",12,"",2,"Business value of Microsoft Power Platform services","https://aiskillsnavigator.microsoft.com/explore/search/module-abd43518c863fe626065695d15013adc162464b859c4b34746652c9d05e271ea",verbatim
+4,"LowCode Automation in Work",12,"",3,"Get started with Microsoft Power Platform for app makers","https://aiskillsnavigator.microsoft.com/explore/search/module-80d59db31b8ea67aa71dd865ab7f767feba480600a30e6a20eae47c269626ccd",verbatim
+4,"LowCode Automation in Work",12,"",4,"Build your first app with Power Apps and Dataverse for Teams","https://aiskillsnavigator.microsoft.com/explore/search/module-39306f839ac548960ec8425adcfeacfce07073a9586d10696ce8230d05357a0e",verbatim
+4,"LowCode Automation in Work",12,"",5,"Build a Microsoft Power Automate flow","https://aiskillsnavigator.microsoft.com/explore/search/module-6e725e5e5078d9c841936512f585487c0f9e0cd6f8666571c9469bd95d567338",verbatim
+4,"LowCode Automation in Work",12,"",6,"Create a Microsoft Power Pages site","https://aiskillsnavigator.microsoft.com/explore/search/module-d097943fd92841f21571ac56a3a58db40187fcf4d5fa927fde7e2d365b6b0997",verbatim
+4,"LowCode Automation in Work",12,"",7,"Get started with Power Apps canvas apps","https://aiskillsnavigator.microsoft.com/explore/search/module-a0ecf5a3fe047350706faa704178c8a1bd62d591d0478d90d1ff00dd36dccdaf",verbatim
+4,"LowCode Automation in Work",12,"",8,"Build your first Power App from data in seconds","https://aiskillsnavigator.microsoft.com/explore/search/video-29b8b3b410d8b7e0a500ea81e2d1896b9cd5ff9f784f32f6192ef0c9b2d8336c",verbatim
+4,"LowCode Automation in Work",12,"",9,"Demonstrate the capabilities of Microsoft Power Apps","https://aiskillsnavigator.microsoft.com/explore/search/video-9b1668f11a026d79b6554ab52634a6ab28c555ffdd93df830a3d27d925c48c9c",verbatim
+4,"LowCode Automation in Work",12,"",10,"Extend Dynamics 365 apps with Power Platform and Copilot Studio","https://aiskillsnavigator.microsoft.com/explore/search/module-e824a19994df8e96892ab280d92cb2ce94958b7adb67e23ce9fc22ce96837a0f",verbatim
+5,"Security in the AI Era",10,"",1,"Describe the concepts of cybersecurity - Training | Microsoft Learn","https://learn.microsoft.com/en-us/training/paths/describe-basic-concepts-of-cybersecurity/",verbatim
+5,"Security in the AI Era",10,"",2,"Introduction to security, compliance, and identity concepts - Training | Microsoft Learn","https://learn.microsoft.com/en-us/training/paths/describe-concepts-of-security-compliance-identity/",verbatim
+5,"Security in the AI Era",10,"",3,"Introduction to Microsoft security solutions","https://learn.microsoft.com/en-us/plans/3op7a6tm28dkdz?learnerGroupId=98f0867f-9b78-484a-b379-3d07b797a181&wt.mc_id=gfeet_IND_Impactsummit_wwl_GK",verbatim
+5,"Security in the AI Era",10,"",4,"Guided project – Embrace responsible AI","https://aiskillsnavigator.microsoft.com/explore/search/module-726126bc8838c34fa0d7c96e0c25288f3c95aa4b2575dcd4de2450dcd36f8d27",verbatim
+5,"Security in the AI Era",10,"",5,"Describe the data security solutions of Microsoft Purview","https://aiskillsnavigator.microsoft.com/explore/search/module-4bb66e66d0f4375661bd36317970466da6d55c1a0dd8ff89359af6bd46495860",verbatim
+5,"Security in the AI Era",10,"",6,"Describe the data compliance solutions of Microsoft Purview","https://aiskillsnavigator.microsoft.com/explore/search/module-d076237a1566aea58c059eec0e1cfbd21cd2d18f59690bdf9a91b1226735ceca",verbatim
+5,"Security in the AI Era",10,"",7,"Perform basic administrative tasks for Microsoft 365 Copilot","https://aiskillsnavigator.microsoft.com/explore/search/module-fb6b9b65d5c82917b3b75e24ce05ca0a4c672292cb3d645fa500d5cf0463614f",verbatim
+6,"Microsoft Applied Skills",4,"",1,"Enhance your productivity with prebuilt Microsoft 365 Copilot agents - Training | Microsoft Learn","https://learn.microsoft.com/en-us/training/paths/enhance-productivity-prebuilt-agents/",verbatim
+6,"Microsoft Applied Skills",4,"",2,"Microsoft Applied Skills: Generate reports with AI research agents - Applied Skills | Microsoft Learn","https://learn.microsoft.com/en-us/credentials/applied-skills/generate-reports-with-ai-research-agents/",verbatim
